@@ -20,7 +20,7 @@ From your local NeuralRecon repository, with the new files copied over, you can 
 ```
 python3 zed_demo.py --cfg ./config/zed_demo.yaml
 ```
-As soon as script runs, begin scanning your surroundings with the camera to begin fragment collection. Fragments are formed from frames with sufficient relative angular / translational displacement, so try to move around. 
+As soon as script runs, begin scanning your surroundings with the camera to begin fragment collection. Fragments are formed from frames with sufficient relative angular / translational displacement, so try to move around. Repeat this process for as long as you wish to collect data.
 
 + **If no fragments are collected before model initiates, the script may crash.**
 
