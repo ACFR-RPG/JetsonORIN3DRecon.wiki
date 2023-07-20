@@ -1,4 +1,6 @@
-# Installation
+`https://developer.nvidia.com/embedded/learn/jetson-agx-orin-devkit-user-guide/two_ways_to_set_up_software.html`
+
+This assumes that the Jetson ORIN has already been flashed with the default L4T BSP image. If not, you will need to flash it with the Jetson SDK manager.
 
 ## 1. First boot setup: 
 
