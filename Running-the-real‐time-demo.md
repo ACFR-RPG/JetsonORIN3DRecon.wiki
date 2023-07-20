@@ -5,11 +5,11 @@ The ZED demo `zed_demo.py` is based on the ARkit demo example provided in the Ne
 
 As this project depends on the NeuralRecon pipeline, you first need to make a local copy of the [NeuralRecon](https://github.com/zju3dv/NeuralRecon) repo. Copy the contents of the `NeuralRecon` folder in this repo, which includes the real-time demo script and a preconfigured config file, over the NeuralRecon repository (No files should be overwritten). 
 
-+ **VIS_INCREMENTAL variable controls the visualization of the reconstruction. It can be disabled for performance gain.**
++ **`VIS_INCREMENTAL` variable controls the visualization of the reconstruction. It can be disabled for performance gain.**
 
-+ **N_WORKERS variable must be 0, or else it will hang.**
++ **`N_WORKERS` variable must be 0, or else it will hang.**
 
-+ **PATH variable is not used in the real-time demo, as all fragments are kept in-memory.**
++ **`PATH` variable is not used in the real-time demo, as all fragments are kept in-memory.**
 
 
 ## 2. Running the ZED real-time demo
@@ -24,6 +24,6 @@ As soon as script runs, begin scanning your surroundings with the camera to begi
 
 + **If no fragments are collected before model initiates, the script may crash.**
 
-If 
+If `VIS_INCREMENTAL` is enabled, a live window will show the reconstructed scene mesh at each training increment.
 
 
