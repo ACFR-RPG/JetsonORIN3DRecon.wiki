@@ -14,8 +14,10 @@ As this project depends on the NeuralRecon pipeline, you first need to make a lo
 
 Make sure that the hardware is set up. The demo was originally tested running onboard a 32 GB Jetson AGX Orin with a connected ZED 2 AI stereo camera. 
 
-From your local NeuralRecon repository, with the new files copied over, you can run the demo with
+From your local NeuralRecon repository, with the new files copied over, you can run the demo in a `neucon` environment terminal with
 ```
 python3 zed_demo.py --cfg ./config/zed_demo.yaml
 ```
+As soon as script runs, begin scanning your surroundings with the camera to begin fragment collection. Fragments are formed from frames with sufficient relative angular / translational displacement, so try to move around. Failure to do so may cause the script to crash.
+
 
