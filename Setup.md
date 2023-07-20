@@ -1,4 +1,4 @@
-# Following rules apply to setting up NeuralRecon and ZED2 camera on a NVIDIA Jetson Orin. 
+# Installation
 
 ## 1. First boot setup: 
 
