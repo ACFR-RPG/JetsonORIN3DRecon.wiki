@@ -1,9 +1,9 @@
 
 ## 1. Setting up the local ZED real-time demo repository
 
-The ZED demo `zed_demo.py` is based on the ARkit demo example provided in the NeuralRecon repository, with the added functionality of data collection using a connected ZED camera.
+The ZED demo `zed_demo.py` is based on the ARkit demo example provided in the NeuralRecon repository, with the added functionality of data collection using a connected ZED 2 camera.
 
-As this project depends on the NeuralRecon pipeline, you first need to make a local copy of the [NeuralRecon](https://github.com/zju3dv/NeuralRecon) repo. Copy the contents of the `NeuralRecon` folder in this repo over the NeuralRecon repository (No files should be overwritten). 
+As this project depends on the NeuralRecon pipeline, you first need to make a local copy of the [NeuralRecon](https://github.com/zju3dv/NeuralRecon) repo. Copy the contents of the `NeuralRecon` folder in this repo, which includes the real-time demo script and a preconfigured config file, over the NeuralRecon repository (No files should be overwritten). 
 
 + **VIS_INCREMENTAL variable controls the visualization of the reconstruction. It can be disabled for performance gain.**
 
