@@ -107,11 +107,3 @@ export CUDA_HOME=/usr/local/cuda
 
 And you're done! Both NeuralRecon and ZED 2 examples should run. For NeuralRecon, additional datasets/checkpoints/models may require setup; refer to their readme for more details.
 
-## 5. Running the ZED demo
-
-The ZED demo `zed_demo.py` is based on the ARkit demo example provided in the NeuralRecon repository, with the added functionality of data collection using a connected ZED camera.
-
-To run the example, copy the NeuralRecon folder on to the NeuralRecon repository (No files should be overwritten). Ensure the `PATH` variable in the config file is pointing to where you want the data to be saved. Then,
-```
-python zed_demo.py --cfg ./config/zed_demo.yaml
-```
