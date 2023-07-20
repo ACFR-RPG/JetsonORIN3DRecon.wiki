@@ -12,10 +12,10 @@ As this project depends on the NeuralRecon pipeline, you first need to make a lo
 
 ## 2. Running the ZED real-time demo
 
-Make sure that the hardware is set up. The demo was originally tested running onboard a 32 GB Jetson AGX Orin with a connected ZED 2 AI stereo camera.
+Make sure that the hardware is set up. The demo was originally tested running onboard a 32 GB Jetson AGX Orin with a connected ZED 2 AI stereo camera. 
 
 From your local NeuralRecon repository, with the new files copied over, you can run the demo with
 ```
-python zed_demo.py --cfg ./config/zed_demo.yaml
+python3 zed_demo.py --cfg ./config/zed_demo.yaml
 ```
 
