@@ -24,6 +24,6 @@ As soon as script runs, begin scanning your surroundings with the camera to begi
 
 + **If no fragments are collected before model initiates, the script may crash.**
 
-If `VIS_INCREMENTAL` is enabled, a live window will show the reconstructed scene mesh on each fragment. Otherwise, saved meshes can be found in `./results`
+If `VIS_INCREMENTAL` is enabled, a live window will show the reconstructed scene mesh on each fragment. Otherwise, saved meshes can be found in the repository folder `/results`
 
 
