@@ -6,6 +6,7 @@ The ZED demo `zed_demo.py` is based on the ARkit demo example provided in the Ne
 To run the example, you first need to make a local copy of the [NeuralRecon](https://github.com/zju3dv/NeuralRecon) repo. Copy the contents of the `NeuralRecon` folder in this repo over the NeuralRecon repository (No files should be overwritten). 
 
 **N_WORKERS variable must be 0, or else it will hang.**
+
 **PATH variable is not used in the real-time demo, as all fragments are kept in-memory.**
 
 
