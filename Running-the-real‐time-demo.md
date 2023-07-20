@@ -1,5 +1,5 @@
 
-## 1. Setting up the local ZED real-time demo repository
+## 1. Setting up the repository
 
 The ZED demo `zed_demo.py` is based on the ARkit demo example provided in the NeuralRecon repository, with the added functionality of data collection using a connected ZED 2 camera.
 
@@ -13,8 +13,6 @@ As this project depends on the NeuralRecon pipeline, you first need to make a lo
 
 
 ## 2. Running the ZED real-time demo
-
-Make sure that the hardware is set up. The demo was originally tested running onboard a 32 GB Jetson AGX Orin with a connected ZED 2 AI stereo camera. 
 
 From your local NeuralRecon repository, with the new files copied over, you can run the demo in a `neucon` environment terminal with
 ```
