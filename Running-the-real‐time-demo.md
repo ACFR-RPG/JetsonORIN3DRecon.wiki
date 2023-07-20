@@ -3,7 +3,7 @@
 
 The ZED demo `zed_demo.py` is based on the ARkit demo example provided in the NeuralRecon repository, with the added functionality of data collection using a connected ZED camera.
 
-To run the example, you first need to make a local copy of the [NeuralRecon](https://github.com/zju3dv/NeuralRecon) repo. Copy the contents of the `NeuralRecon` folder in this repo over the NeuralRecon repository (No files should be overwritten). 
+As this project depends on the NeuralRecon pipeline, you first need to make a local copy of the [NeuralRecon](https://github.com/zju3dv/NeuralRecon) repo. Copy the contents of the `NeuralRecon` folder in this repo over the NeuralRecon repository (No files should be overwritten). 
 
 + **N_WORKERS variable must be 0, or else it will hang.**
 
