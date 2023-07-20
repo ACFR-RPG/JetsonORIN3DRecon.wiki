@@ -2,7 +2,11 @@
 
 This assumes that the Jetson ORIN has already been flashed with the default L4T BSP image. If not, you will need to flash it with the Jetson SDK manager.
 
-## 1. First boot setup: 
+## 1. Hardware setup: 
+
+Power on the Jetson Orin via the USB-C power adapter. Connect the ZED 2 Camera to it using any available USB-A port.
+
+## 2. First boot setup: 
 
 `https://www.stereolabs.com/blog/getting-started-with-jetson-agx-orin-devkit/`
 
@@ -22,7 +26,7 @@ chmod +x ZED_SDK*
 ./ZED_SDK_Tegra_L4T<l4t_version>_v<ZED_SDK_version>.run  
 ```
 
-## 2. Setting up NeuralRecon dependencies 
+## 3. Setting up NeuralRecon dependencies 
 
 `https://github.com/zju3dv/NeuralRecon`
 
@@ -59,7 +63,7 @@ conda env create -f environment.yaml
 conda activate neucon 
 ```
 
-## 3. Setting up the ZED python SDK 
+## 4. Setting up the ZED python SDK 
 
 `https://www.stereolabs.com/docs/app-development/python/install/`
 
@@ -76,7 +80,7 @@ cd "/usr/local/zed/"
 python3 get_python_api.py 
 ```
 
-## 4. Setting up the Orin specific Pytorch
+## 5. Setting up the Orin specific Pytorch
 
 `https://docs.nvidia.com/deeplearning/frameworks/install-pytorch-jetson-platform/index.html`
 
