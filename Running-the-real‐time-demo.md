@@ -5,7 +5,7 @@ The ZED demo `zed_demo.py` is based on the ARkit demo example provided in the Ne
 
 As this project depends on the NeuralRecon pipeline, you first need to make a local copy of the [NeuralRecon](https://github.com/zju3dv/NeuralRecon) repo. Copy the contents of the `NeuralRecon` folder in this repo over the NeuralRecon repository (No files should be overwritten). 
 
-+ **VIS_INCREMENTAL variable controls the visualization of the reconstructed mesh. It can be disabled for performance gain.**
++ **VIS_INCREMENTAL variable controls the visualization of the reconstruction. It can be disabled for performance gain.**
 
 + **N_WORKERS variable must be 0, or else it will hang.**
 
